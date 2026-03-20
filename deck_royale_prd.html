@@ -1,0 +1,37 @@
+# Deck Royale - Ürün Gereksinim Dokümanı (PRD)
+
+## 1. Proje Özeti
+Deck Royale, Clash Royale oyuncularının oyun verilerini analiz ederek AI destekli kişiselleştirilmiş deste önerileri sunan bir mobil uygulamadır.
+
+## 2. Temel Kullanıcı Akışı
+1. **Giriş:** Kullanıcı Oyuncu ID'sini girer.
+2. **Analiz:** Sistem Clash Royale API üzerinden verileri çeker ve AI modeli kart seviyeleri, meta ve maç geçmişini analiz eder.
+3. **Öneriler:** Kullanıcıya 5 farklı kategoride (Meta, Hızlı Döngü, Agresif vb.) deste sunulur.
+4. **Rehberlik:** Her deste için detaylı oynanış stratejisi ve alternatif kart önerileri gösterilir.
+
+## 3. Ekran Listesi ve Detaylar
+
+### S1: Giriş Ekranı (Landing/Login)
+- **Özellikler:** Clash Royale estetiğinde modern tasarım, Oyuncu ID giriş alanı (#XXXXXX), "Analizi Başlat" butonu.
+
+### S2: Oyuncu Profil & Genel Bakış
+- **Özellikler:** Oyuncu kupası, Arena görseli, Galibiyet oranı, "En Çok Kullanılan Kartlar" listesi, AI tarafından belirlenen "Oyun Stili" (Agresif/Savunmacı).
+
+### S3: AI Deste Önerileri (Dashboard)
+- **Özellikler:** 5 farklı deste kartı:
+    - En İyi Ana Deste
+    - Agresif (Beatdown)
+    - Savunma (Control)
+    - Hızlı Döngü (Cycle)
+    - Meta Karşıtı (Anti-Meta)
+- Her deste için ortalama iksir maliyeti ve sinerji puanı.
+
+### S4: Deste Detay & Kullanım Rehberi
+- **Özellikler:** 8 kartlık deste görünümü, her kart için 3 alternatif öneri, "Nasıl Oynanır?" rehberi, güçlü/zayıf olduğu eşleşmeler.
+
+### S5: Kart Geliştirme & Akademi
+- **Özellikler:** "Yükseltilmesi Önerilen Kartlar" listesi, Meta trendleri, AI'nın gelecek tahminleri.
+
+## 4. Tasarım İlkeleri
+- **Tema:** Clash Royale'in epik ve oyunsu havasını yansıtan dark mode ağırlıklı, altın ve mavi vurgulu tasarım.
+- **Etkileşim:** Kartların üzerine dokunulduğunda açılan detaylar, akıcı geçişler.
